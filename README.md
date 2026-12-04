@@ -1,6 +1,16 @@
 # Hotpath
 
-**A just-in-time compiler for AI agents.**
+**A just-in-time compiler for AI agents.** Your agent does a job once. Hotpath runs it every day after as checked code, for about 30–60× less model cost.
+
+[![npm](https://img.shields.io/npm/v/@hotpathrun/cli?label=npm&color=ff4a1c)](https://www.npmjs.com/package/@hotpathrun/cli)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Node 22+](https://img.shields.io/badge/node-22%2B-339933)](https://nodejs.org)
+[![No account needed](https://img.shields.io/badge/account-not%20needed-success)](#ten-minute-quickstart)
+[![GitHub stars](https://img.shields.io/github/stars/hotpath-run/hotpath?style=social)](https://github.com/hotpath-run/hotpath/stargazers)
+
+```bash
+npx @hotpathrun/cli init && npx @hotpathrun/cli demo   # one minute, on a free local model or your own key
+```
 
 Hotpath watches your agent run, finds the paths it repeats, and compiles them into a plain workflow you can read: the tool calls become code, and a model is called only for the text that needs judgment. When a tool changes shape, the run is handed back to your agent, which records the new path.
 
@@ -47,6 +57,8 @@ On `qwen3:1.7b` the whole demo takes under a minute.
 The demo needs a model that can call tools. `qwen3:1.7b` is enough for it; if a small model skips a tool call, the 3 runs differ and `learn` says so. Run `hotpath demo` again, or pick a stronger model for the agent in `init`.
 
 To keep the command around: `npm i -g @hotpathrun/cli`, then `hotpath demo` and `hotpath --help`.
+
+If the demo was useful, a ⭐ on this repo helps other people with agent bills find it. If it broke, [open an issue](https://github.com/hotpath-run/hotpath/issues/new/choose): that helps even more.
 
 ## Optional: the dashboard
 
